@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SliceDesk",
+      "hasCanvas": false,
+      "bodyTextLen": 1335,
+      "bodyTextHash": "6ec0083ab0c4f7a3d38ce90acec483872e678455e77b8f83cc0af2e99d52b7c9",
+      "bodyTextPrefix": "PAPER EXECUTION SliceDesk TWAP and VWAP parent orders broken int",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SliceDesk",
+      "hasCanvas": false,
+      "bodyTextLen": 1335,
+      "bodyTextHash": "4134557bcb2ee28cfe7c6d41698f8bc1faec12803c20fd803287004908c3920a",
+      "bodyTextPrefix": "PAPER EXECUTION SliceDesk TWAP and VWAP parent orders broken int",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

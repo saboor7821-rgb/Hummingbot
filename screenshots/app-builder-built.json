@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SliceDesk",
+      "hasCanvas": false,
+      "bodyTextLen": 1335,
+      "bodyTextHash": "235ae1bd71125790247865b2e1483f32449b98255f0d5d68e804b6f922c0fad2",
+      "bodyTextPrefix": "PAPER EXECUTION SliceDesk TWAP and VWAP parent orders broken int",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SliceDesk",
+      "hasCanvas": false,
+      "bodyTextLen": 1335,
+      "bodyTextHash": "097e6f1ea6a8ca49b2dc30d554c0cf932df448f9b26d068c27812892f05476d3",
+      "bodyTextPrefix": "PAPER EXECUTION SliceDesk TWAP and VWAP parent orders broken int",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
